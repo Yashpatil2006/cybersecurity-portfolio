@@ -1,182 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Yash Patil - Cybersecurity portfolio, projects and technical research.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yash Patil's cybersecurity portfolio: learning, projects, and security labs.">
+  <meta name="theme-color" content="#09090b">
   <title>Yash Patil | Cybersecurity Portfolio</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/content.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
 <body>
-  <canvas id="network-canvas" aria-hidden="true"></canvas>
-
-  <header class="header">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
     <nav class="navbar container" aria-label="Primary navigation">
-      <a href="#home" class="logo">YP<span>_</span></a>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
-        &#9776;
+      <a class="logo" href="index.html" aria-label="Yash Patil home">YP<span>_</span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
       </button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#blogs">Blogs</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="research.html#labs">Security Labs</a></li>
+        <li><a href="research.html#disclosures">Vulnerability Research</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="certifications.html">Certifications</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section class="hero container" id="home">
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
       <div class="hero-content">
-        <div class="status"><span class="status-dot"></span>CYBERSECURITY PORTFOLIO</div>
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> CYBERSECURITY PORTFOLIO</p>
         <p class="intro">Hello, I'm</p>
-        <h1>Yash Patil<span>.</span></h1>
-        <h2 class="typing-line">
-          <span id="typing-text">Aspiring Penetration Tester</span>
-          <span class="cursor" aria-hidden="true">|</span>
-        </h2>
-        <p class="hero-description">
-          Information Technology engineering student passionate about understanding systems,
-          exploring vulnerabilities, and building secure digital solutions.
-        </p>
-        <div class="hero-buttons">
-          <a href="#projects" class="btn primary">Explore My Work</a>
-          <a href="#blogs" class="btn secondary">Read My Blogs</a>
+        <h1 id="hero-title">Yash Patil<span>.</span></h1>
+        <p class="hero-role">Aspiring Penetration Tester</p>
+        <p class="hero-description">Information Technology engineering student interested in cybersecurity, penetration testing, network security, and security operations.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="projects.html">Explore my work</a>
+          <a class="button button-secondary" href="resume.html">Resume</a>
+          <a class="hero-about-link" href="about.html">About me <span aria-hidden="true">→</span></a>
         </div>
         <p class="location">Pune, Maharashtra, India</p>
       </div>
 
       <div class="hero-visual" aria-hidden="true">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="orbit orbit-three"></div>
+        <svg class="network-art" viewBox="0 0 480 360" fill="none">
+          <g class="network-lines">
+            <path d="M38 169 118 91 187 134 244 73 358 111 433 61M38 169 112 277 188 222 287 270 398 221 449 279M118 91l-6 186m75-143 100 136m-43-197 43 197m71-159 40 110m-153-35 111-110M38 169l150 53m99 48 111-49"/>
+          </g>
+          <path class="network-accent" d="m118 91 69 43 57-61"/>
+          <g class="network-nodes">
+            <circle cx="38" cy="169" r="5"/><circle cx="118" cy="91" r="5"/>
+            <circle cx="187" cy="134" r="5"/><circle cx="244" cy="73" r="5"/>
+            <circle cx="358" cy="111" r="5"/><circle cx="433" cy="61" r="5"/>
+            <circle cx="112" cy="277" r="5"/><circle cx="188" cy="222" r="5"/>
+            <circle cx="287" cy="270" r="5"/><circle cx="398" cy="221" r="5"/>
+            <circle cx="449" cy="279" r="5"/>
+          </g>
+        </svg>
         <div class="security-core">
-          <svg viewBox="0 0 100 100" fill="none" class="shield-icon">
-            <path d="M50 8 L85 22 V49 C85 69 70 84 50 94 C30 84 15 69 15 49 V22 Z" stroke="currentColor" stroke-width="3"/>
+          <svg class="shield-icon" viewBox="0 0 100 100" fill="none">
+            <path d="M50 8 85 22v27c0 20-15 35-35 45C30 84 15 69 15 49V22L50 8Z" stroke="currentColor" stroke-width="3"/>
             <rect x="35" y="45" width="30" height="25" rx="4" stroke="currentColor" stroke-width="3"/>
-            <path d="M41 45 V36 A9 9 0 0 1 59 36 V45" stroke="currentColor" stroke-width="3"/>
+            <path d="M41 45v-9a9 9 0 0 1 18 0v9" stroke="currentColor" stroke-width="3"/>
             <circle cx="50" cy="56" r="3" fill="currentColor"/>
           </svg>
         </div>
-        <span class="floating-label label-one">TCP/IP</span>
-        <span class="floating-label label-two">Linux</span>
-        <span class="floating-label label-three">Security</span>
-        <span class="floating-label label-four">Python</span>
       </div>
     </section>
 
-    <section class="section container reveal" id="about">
-      <p class="section-number">01 / INTRODUCTION</p>
-      <h2 class="section-title">About Me</h2>
-      <div class="about-grid">
-        <article class="glass-card">
-          <h3>Who I Am</h3>
-          <p>I am an Information Technology engineering student based in Pune, India. My interests include cybersecurity, penetration testing, network security, and security operations.</p>
-          <p>I believe in learning through practical experimentation, authorized security labs, and continuous improvement.</p>
-        </article>
-        <article class="glass-card">
-          <h3>My Education</h3>
-          <p class="accent">B.E. Information Technology</p>
-          <p>Savitribai Phule Pune University</p>
-          <p>Currently pursuing</p>
-          <div class="card-divider"></div>
-          <p class="accent">Diploma</p>
-          <p>Final Percentage: 85.65%</p>
-        </article>
+    <section class="section container" aria-labelledby="focus-title">
+      <p class="section-kicker">01 / PORTFOLIO</p>
+      <h2 class="section-title" id="focus-title">Portfolio overview</h2>
+      <p class="section-lead">Development projects, security-lab study, and cybersecurity topics I’m learning.</p>
+      <div class="feature-grid">
+        <a class="glass-card feature-card" href="projects.html">
+          <span class="feature-index">01</span>
+          <h3>Projects</h3>
+          <p>Explore my software projects and the details available for each.</p>
+          <span class="text-link">View projects <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="glass-card feature-card" href="research.html#labs">
+          <span class="feature-index">02</span>
+          <h3>Security labs</h3>
+          <p>Read about learning areas, authorized practice, and responsible research.</p>
+          <span class="text-link">Explore labs <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="glass-card feature-card" href="blogs.html">
+          <span class="feature-index">03</span>
+          <h3>Technical writing</h3>
+          <p>Browse published technical articles and security notes.</p>
+          <span class="text-link">Visit the blog <span aria-hidden="true">→</span></span>
+        </a>
       </div>
     </section>
 
-    <section class="section container reveal" id="skills">
-      <p class="section-number">02 / LEARNING</p>
-      <h2 class="section-title">Technical Skills</h2>
-      <div class="skills-grid">
-        <article class="skill-card">
-          <h3>Cybersecurity</h3>
-          <ul><li>Network Security</li><li>Vulnerability Assessment</li><li>Basic Penetration Testing</li><li>Security Fundamentals</li></ul>
-        </article>
-        <article class="skill-card">
-          <h3>Systems &amp; Tools</h3>
-          <ul><li>Linux</li><li>Kali Linux</li><li>Nmap</li><li>Wireshark</li><li>Burp Suite</li></ul>
-        </article>
-        <article class="skill-card">
-          <h3>Development</h3>
-          <ul><li>Python</li><li>HTML &amp; CSS</li><li>JavaScript</li><li>Git &amp; GitHub</li></ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="section container reveal" id="projects">
-      <p class="section-number">03 / WORK</p>
-      <h2 class="section-title">Projects</h2>
-      <div class="projects-grid">
-        <article class="glass-card project-card">
-          <span class="project-type">Development Project</span>
-          <h3>Planify</h3>
-          <p>A planning and productivity application focused on organizing tasks and improving personal workflow.</p>
-          <div class="tech-tags"><span>Development</span><span>Planning</span></div>
-        </article>
-        <article class="glass-card project-card">
-          <span class="project-type">Development Project</span>
-          <h3>Sahayata</h3>
-          <p>An application designed to improve access to assistance and support through a structured digital platform.</p>
-          <div class="tech-tags"><span>Development</span><span>Web Application</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section container reveal" id="research">
-      <p class="section-number">04 / RESEARCH</p>
-      <h2 class="section-title">Research &amp; Labs</h2>
-      <div class="research-grid">
-        <article class="glass-card mini-card"><span class="tag">Lab</span><h3>Web Security</h3><p>OWASP Top 10 fundamentals and authorized lab exercises.</p></article>
-        <article class="glass-card mini-card"><span class="tag">Lab</span><h3>Network Analysis</h3><p>Packet inspection and network behavior analysis with Wireshark.</p></article>
-        <article class="glass-card mini-card"><span class="tag">Study</span><h3>Security Operations</h3><p>Continuous learning in monitoring, detection, and incident response.</p></article>
-      </div>
-    </section>
-
-    <section class="section container reveal" id="blogs">
-      <p class="section-number">05 / WRITING</p>
-      <h2 class="section-title">Blogs</h2>
-      <div class="blog-grid">
-        <article class="glass-card mini-card"><span class="tag">Cybersecurity</span><h3>Security Learning Notes</h3><p>Practical notes from networking and security labs.</p></article>
-        <article class="glass-card mini-card"><span class="tag">Linux</span><h3>Linux for Security</h3><p>Commands and workflows used for analysis and testing.</p></article>
-      </div>
-    </section>
-
-    <section class="section container reveal" id="certifications">
-      <p class="section-number">06 / CREDENTIALS</p>
-      <h2 class="section-title">Certifications</h2>
-      <div class="cert-grid">
-        <article class="glass-card mini-card"><span class="tag">In Progress</span><h3>Cybersecurity Certification</h3><p>Certification preparation and practical skills development.</p></article>
-      </div>
-    </section>
-
-    <section class="section container reveal" id="contact">
-      <p class="section-number">07 / CONNECT</p>
-      <h2 class="section-title">Contact</h2>
-      <div class="contact-grid">
-        <article class="glass-card">
-          <h3>Get in Touch</h3>
-          <p>Open to cybersecurity opportunities, collaborations, and learning discussions.</p>
-        </article>
-        <article class="glass-card">
-          <h3>Profiles</h3>
-          <a class="contact-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        </article>
+    <section class="section container section-compact" aria-labelledby="profile-title">
+      <div class="glass-card profile-callout">
+        <div>
+          <p class="section-kicker">02 / PROFILE</p>
+          <h2 id="profile-title">Areas of interest</h2>
+          <p>I'm an Information Technology engineering student interested in cybersecurity, penetration testing, network security, and security operations.</p>
+        </div>
+        <a class="button button-secondary" href="about.html">More about me</a>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>&copy; <span id="year"></span> Yash Patil</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Yash Patil</p>
+      <a href="#main">Back to top ↑</a>
+    </div>
   </footer>
-
-  <button id="back-to-top" aria-label="Back to top">&#8593;</button>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
 </body>
 </html>
